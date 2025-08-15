@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Budget Buddy</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="sidebar">
+        <h2>BudgetBuddy</h2>
+        <a href="#">Dashboard</a>
+        <a href="#">Categories</a>
+        <a href="#">Reports</a>
+        <a href="#">Settings</a>
+      </div>
+      <div class="main">
+        <div class="header">
+          <div class="balance">Total Balance: <strong>5,250/-</strong></div>
+          <div class="profile">
+            <span>Karthi Bullari</span>
+            <span class="user-name">KB</span>
+          </div>
+        </div>
+        <div class="overview">
+          <div class="card">
+            <h3>Total Balance</h3>
+            <p class="green">5,250/-</p>
+          </div>
+          <div class="card">
+            <h3>Total Spent</h3>
+            <p class="red">1,500/-</p>
+          </div>
+          <div class="card">
+            <h3>Savings %</h3>
+            <p class="yellow">30%</p>
+          </div>
+          <div class="card">
+            <h3>Top Category</h3>
+            <p>Food & Dining</p>
+          </div>
+        </div>
+        <div class="transactions">
+          <h3>Recent Transactions</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Category</th>
+                <th>Amount</th>
+                <th>Type</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>15 Aug 2025</td>
+                <td>Food</td>
+                <td class="red">- 50/-</td>
+                <td>Expense</td>
+              </tr>
+              <tr>
+                <td>14 Aug 2025</td>
+                <td>Salary</td>
+                <td class="green">+ 2,000/-</td>
+                <td>Income</td>
+              </tr>
+              <tr>
+                <td>13 Aug 2025</td>
+                <td>Transport</td>
+                <td class="red">- 20/-</td>
+                <td>Expense</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="breakdown">
+          <h3>Spending Breakdown</h3>
+          <p>Food</p>
+          <div class="progress-bar"><div class="progress food"></div></div>
+          <p>Transport</p>
+          <div class="progress-bar"><div class="progress transport"></div></div>
+          <p>Bills</p>
+          <div class="progress-bar"><div class="progress bills"></div></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
